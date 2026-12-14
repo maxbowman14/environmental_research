@@ -1,7 +1,384 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Increasing Greenhouse Gases</title><style>body{margin:0;font:18px/1.6 system-ui,sans-serif;background:#f1f7f4;color:#173b3b}main{max-width:800px;margin:3rem auto;padding:2rem;background:white;border-radius:16px;box-shadow:0 5px 25px #1232}a{color:#146553;font-weight:700}h1{line-height:1.2}.note{background:#e7f5ec;padding:1rem;border-left:5px solid #31876a;border-radius:5px}</style></head><body><main><a href="index.html">← Back to all topics</a><h1>Increasing Greenhouse Gases</h1><p class="note"><strong>Driving question:</strong> 
+<!DOCTYPE html>
+<html lang="en">
 
-https://phet.colorado.edu/sims/html/greenhouse-effect/latest/greenhouse-effect_all.html
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <title>Increasing Greenhouse Gases</title>
 
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-</p><h2>Think about it</h2><ol><li>What human activities contribute to this issue?</li><li>What are two environmental impacts?</li><li>What evidence could support a possible solution?</li></ol></main></body></html>
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: system-ui, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      background: #f1f7f4;
+      color: #173b3b;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 40px;
+      background: #ffffff;
+      border-radius: 18px;
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      margin-top: 15px;
+      margin-bottom: 10px;
+      font-size: clamp(28px, 5vw, 38px);
+      line-height: 1.2;
+      color: #145743;
+    }
+
+    h2 {
+      margin-top: 35px;
+      margin-bottom: 15px;
+      font-size: 24px;
+      color: #17644e;
+    }
+
+    p {
+      margin-bottom: 18px;
+    }
+
+    a {
+      color: #146553;
+      font-weight: 600;
+    }
+
+    a:hover {
+      color: #0b4034;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #e0a42b;
+      outline-offset: 4px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 15px;
+      text-decoration: none;
+    }
+
+    .subtitle {
+      color: #526a63;
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    /* Driving Question */
+
+    .driving-question {
+      background: #e7f5ec;
+      border-left: 6px solid #31876a;
+      padding: 22px;
+      border-radius: 10px;
+      margin: 25px 0;
+    }
+
+    .driving-question strong {
+      display: block;
+      margin-bottom: 8px;
+      color: #145743;
+      font-size: 18px;
+    }
+
+    /* Resource Cards */
+
+    .resources {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .resource-card {
+      padding: 22px;
+      background: #f8fbf9;
+      border: 1px solid #d7e8df;
+      border-radius: 12px;
+    }
+
+    .resource-card h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      color: #145743;
+    }
+
+    .resource-card p {
+      margin: 0 0 15px;
+      color: #425d53;
+    }
+
+    .resource-type {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 3px 10px;
+      border-radius: 20px;
+      background: #e2f1e8;
+      color: #175b45;
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .resource-button {
+      display: inline-block;
+      padding: 10px 18px;
+      background: #176b52;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 700;
+      transition: background 0.2s;
+    }
+
+    .resource-button:hover {
+      background: #0d4938;
+      color: white;
+    }
+
+    /* Reflection Questions */
+
+    .reflection {
+      background: #f5f8fa;
+      border-radius: 12px;
+      padding: 22px 28px;
+      margin-top: 20px;
+    }
+
+    .reflection ol {
+      padding-left: 25px;
+      margin: 0;
+    }
+
+    .reflection li {
+      margin-bottom: 18px;
+      padding-left: 6px;
+    }
+
+    .reflection li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Footer */
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #dce8e2;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 12px;
+      }
+
+      main {
+        margin: 10px auto;
+        padding: 24px 18px;
+      }
+
+      .resource-card {
+        padding: 18px;
+      }
+
+      .reflection {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main>
+
+    <!-- Navigation -->
+
+    <nav aria-label="Back navigation">
+      <a class="back-link" href="index.html">
+        ← Back to All Topics
+      </a>
+    </nav>
+
+    <!-- Page Header -->
+
+    <header>
+      <h1>🌎 Increasing Greenhouse Gases</h1>
+
+      <p class="subtitle">
+        Exploring how human activities affect Earth's atmosphere
+        and climate.
+      </p>
+    </header>
+
+    <!-- Driving Question -->
+
+    <section class="driving-question">
+
+      <strong>Driving Question</strong>
+
+      How do human activities increase greenhouse gases
+      in Earth's atmosphere, and how can we reduce
+      their environmental impacts?
+
+    </section>
+
+    <!-- Learning Resources -->
+
+    <section aria-labelledby="resources-heading">
+
+      <h2 id="resources-heading">Explore the Resources</h2>
+
+      <p>
+        Use the simulation, scientific information, and article
+        below to investigate greenhouse gases and their effects
+        on Earth's environment.
+      </p>
+
+      <div class="resources">
+
+        <!-- PhET Simulation -->
+
+        <article class="resource-card">
+
+          <span class="resource-type">Interactive Simulation</span>
+
+          <h3>PhET: The Greenhouse Effect</h3>
+
+          <p>
+            Explore how greenhouse gases interact with energy
+            and influence Earth's temperature.
+          </p>
+
+          <a
+            class="resource-button"
+            href="https://phet.colorado.edu/sims/html/greenhouse-effect/latest/greenhouse-effect_all.html"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Launch Simulation ↗
+          </a>
+
+        </article>
+
+        <!-- NASA Resource -->
+
+        <article class="resource-card">
+
+          <span class="resource-type">Scientific Information</span>
+
+          <h3>NASA: Climate Change</h3>
+
+          <p>
+            Investigate scientific evidence about climate change,
+            greenhouse gases, and changes to Earth's climate.
+          </p>
+
+          <a
+            class="resource-button"
+            href="https://science.nasa.gov/climate-change/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Explore NASA Resources ↗
+          </a>
+
+        </article>
+
+        <!-- ScienceDaily Article -->
+
+        <article class="resource-card">
+
+          <span class="resource-type">Science Article</span>
+
+          <h3>ScienceDaily: Climate Research</h3>
+
+          <p>
+            Read about scientific research related to
+            environmental change and consider how scientists
+            use evidence to understand environmental problems.
+          </p>
+
+          <a
+            class="resource-button"
+            href="https://www.sciencedaily.com/releases/2026/12/261208005303.htm"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Read the Article ↗
+          </a>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- Reflection Questions -->
+
+    <section aria-labelledby="reflection-heading">
+
+      <h2 id="reflection-heading">Think About It</h2>
+
+      <p>
+        After exploring the resources, use evidence
+        from what you learned to answer these questions.
+      </p>
+
+      <div class="reflection">
+
+        <ol>
+
+          <li>
+            <strong>Human Activities:</strong>
+            What human activities contribute to increasing
+            greenhouse gases in the atmosphere?
+          </li>
+
+          <li>
+            <strong>Environmental Impacts:</strong>
+            Identify and explain two ways increasing
+            greenhouse gases affect Earth's environment.
+          </li>
+
+          <li>
+            <strong>Possible Solutions:</strong>
+            Describe one possible solution that could
+            reduce greenhouse gas emissions. What scientific
+            evidence supports your solution?
+          </li>
+
+        </ol>
+
+      </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+      <a href="index.html">
+        ← Return to All Environmental Topics
+      </a>
+
+    </footer>
+
+  </main>
+
+</body>
+</html>
