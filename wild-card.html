@@ -1,10 +1,488 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wild Card</title><style>body{font:18px/1.6 system-ui;background:#edf6f1;color:#183b35}main{max-width:800px;margin:3rem auto;padding:2rem;background:white;border-radius:16px}a{color:#146553;font-weight:bold}</style></head><body><main><a href="index.html">← Back to all topics</a><h1>❓ Wild Card: Choose Your Own Environmental Issue</h1><p><strong>Driving question:</strong> What environmental issue would you like to investigate?</p><p>Choose a human-caused environmental issue not already covered by the other topics.</p><h2>Investigate</h2><ol><li>What issue did you choose, and where is it happening?</li><li>What human activities contribute to it?</li><li>How does it affect living things or Earth's systems?</li><li>What evidence supports your explanation?</li><li>What solutions are possible?</li></ol><p>Use trustworthy sources and record where you found your information.</p>
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<p><<h2>Good places to look for topics:</h2></p>
+  <title>Wild Card: Choose Your Own Environmental Issue</title>
 
-https://www.ck12.org/flexi/earth-science/availability-of-natural-resources/
+  <style>
 
-https://gpm.nasa.gov/education/societal-applications
+    /* =====================================
+       ORANGE & GOLD COLOR THEME
+    ===================================== */
 
-</main></body></html>
+    :root {
+      --primary: #B85C16;
+      --primary-dark: #783A0C;
+      --background: #FFF8ED;
+      --light-accent: #FFE9C6;
+      --card-background: #FFFCF6;
+      --border: #EED5A8;
+      --text: #49341F;
+      --secondary-text: #6E5841;
+    }
+
+    /* =====================================
+       GENERAL PAGE FORMATTING
+    ===================================== */
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: system-ui, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      background: var(--background);
+      color: var(--text);
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 40px;
+      background: white;
+      border-radius: 18px;
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      margin-top: 15px;
+      margin-bottom: 10px;
+      font-size: clamp(28px, 5vw, 38px);
+      line-height: 1.2;
+      color: var(--primary-dark);
+    }
+
+    h2 {
+      margin-top: 35px;
+      margin-bottom: 15px;
+      font-size: 24px;
+      color: var(--primary);
+    }
+
+    p {
+      margin-bottom: 18px;
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    a:hover {
+      color: var(--primary-dark);
+    }
+
+    a:focus-visible {
+      outline: 3px solid #D49A24;
+      outline-offset: 4px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 15px;
+      text-decoration: none;
+    }
+
+    .subtitle {
+      color: var(--secondary-text);
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    /* =====================================
+       DRIVING QUESTION
+    ===================================== */
+
+    .driving-question {
+      background: var(--light-accent);
+      border-left: 6px solid var(--primary);
+      padding: 22px;
+      border-radius: 10px;
+      margin: 25px 0;
+    }
+
+    .driving-question strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--primary-dark);
+      font-size: 18px;
+    }
+
+    /* =====================================
+       RESOURCE CARDS
+    ===================================== */
+
+    .resources {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .resource-card {
+      padding: 22px;
+      background: var(--card-background);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .resource-card h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      color: var(--primary-dark);
+    }
+
+    .resource-card p {
+      margin: 0 0 15px;
+      color: var(--secondary-text);
+    }
+
+    .resource-type {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 4px 12px;
+      border-radius: 20px;
+      background: var(--light-accent);
+      color: var(--primary-dark);
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .resource-button {
+      display: inline-block;
+      padding: 10px 18px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 700;
+      transition: background 0.2s;
+    }
+
+    .resource-button:hover {
+      background: var(--primary-dark);
+      color: white;
+    }
+
+    /* =====================================
+       TOPIC IDEAS
+    ===================================== */
+
+    .topic-ideas {
+      background: var(--light-accent);
+      border-radius: 12px;
+      padding: 22px 28px;
+      margin-top: 20px;
+    }
+
+    .topic-ideas ul {
+      margin-bottom: 0;
+      padding-left: 24px;
+    }
+
+    .topic-ideas li {
+      margin-bottom: 10px;
+    }
+
+    /* =====================================
+       INVESTIGATION QUESTIONS
+    ===================================== */
+
+    .reflection {
+      background: var(--card-background);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px 28px;
+      margin-top: 20px;
+    }
+
+    .reflection ol {
+      padding-left: 25px;
+      margin: 0;
+    }
+
+    .reflection li {
+      margin-bottom: 18px;
+      padding-left: 6px;
+    }
+
+    .reflection li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* =====================================
+       FOOTER
+    ===================================== */
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+
+    /* =====================================
+       MOBILE FORMATTING
+    ===================================== */
+
+    @media (max-width: 600px) {
+
+      body {
+        padding: 12px;
+      }
+
+      main {
+        margin: 10px auto;
+        padding: 24px 18px;
+      }
+
+      .resource-card {
+        padding: 18px;
+      }
+
+      .reflection,
+      .topic-ideas {
+        padding: 20px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <main>
+
+    <!-- Navigation -->
+
+    <nav aria-label="Back navigation">
+      <a class="back-link" href="index.html">
+        ← Back to All Topics
+      </a>
+    </nav>
+
+    <!-- Page Header -->
+
+    <header>
+
+      <h1>🎲 Wild Card: Choose Your Own Environmental Issue</h1>
+
+      <p class="subtitle">
+        Become an environmental investigator by choosing
+        a human-caused environmental issue that interests you.
+      </p>
+
+    </header>
+
+    <!-- Driving Question -->
+
+    <section class="driving-question">
+
+      <strong>Driving Question</strong>
+
+      How are human activities contributing to an environmental
+      issue of your choice, what effects does the issue have
+      on Earth's systems, and what solutions could reduce
+      its environmental impacts?
+
+    </section>
+
+    <!-- Choose Your Topic -->
+
+    <section aria-labelledby="topic-heading">
+
+      <h2 id="topic-heading">Choose Your Environmental Issue</h2>
+
+      <p>
+        Select a human-caused environmental issue that
+        is not already covered by the other topics.
+        Your goal is to investigate its causes,
+        environmental impacts, and possible solutions.
+      </p>
+
+      <div class="topic-ideas">
+
+        <strong>Need an idea? Consider investigating:</strong>
+
+        <ul>
+          <li>Deforestation and habitat destruction</li>
+          <li>Overfishing and declining fish populations</li>
+          <li>Invasive species introduced by humans</li>
+          <li>Urban development and habitat fragmentation</li>
+          <li>Air pollution from vehicles and factories</li>
+          <li>Soil erosion caused by human activities</li>
+          <li>Light pollution and its effects on wildlife</li>
+          <li>Water shortages and groundwater depletion</li>
+          <li>Mining and habitat destruction</li>
+          <li>Noise pollution and animal communication</li>
+        </ul>
+
+      </div>
+
+    </section>
+
+    <!-- Learning Resources -->
+
+    <section aria-labelledby="resources-heading">
+
+      <h2 id="resources-heading">Explore the Resources</h2>
+
+      <p>
+        Use these resources to help you choose
+        an environmental issue and begin your investigation.
+        You may also use other trustworthy scientific sources.
+      </p>
+
+      <div class="resources">
+
+        <!-- CK-12 Resource -->
+
+        <article class="resource-card">
+
+          <span class="resource-type">Earth Science Resource</span>
+
+          <h3>CK-12: Availability of Natural Resources</h3>
+
+          <p>
+            Explore questions about Earth's natural resources
+            and how their availability affects human activities.
+            Consider environmental issues related to resource
+            extraction, consumption, and conservation.
+          </p>
+
+          <a
+            class="resource-button"
+            href="https://www.ck12.org/flexi/earth-science/availability-of-natural-resources/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Explore Natural Resources ↗
+          </a>
+
+        </article>
+
+        <!-- NASA Resource -->
+
+        <article class="resource-card">
+
+          <span class="resource-type">Scientific Applications</span>
+
+          <h3>NASA: Earth Science &amp; Society</h3>
+
+          <p>
+            Discover how scientists use satellite observations
+            and environmental data to investigate changes
+            to Earth's systems. Explore real-world applications
+            related to water, weather, agriculture,
+            and environmental conditions.
+          </p>
+
+          <a
+            class="resource-button"
+            href="https://gpm.nasa.gov/education/societal-applications"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Explore NASA Resources ↗
+          </a>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- Investigation Questions -->
+
+    <section aria-labelledby="reflection-heading">
+
+      <h2 id="reflection-heading">Your Investigation</h2>
+
+      <p>
+        After choosing your topic, use trustworthy
+        scientific resources to answer the following
+        questions. Include evidence from your research.
+      </p>
+
+      <div class="reflection">
+
+        <ol>
+
+          <li>
+            <strong>Identify the Issue:</strong>
+            What environmental issue did you choose?
+            Where is it happening, and why is it important?
+          </li>
+
+          <li>
+            <strong>Human Activities:</strong>
+            What human activities are causing or
+            contributing to this environmental issue?
+          </li>
+
+          <li>
+            <strong>Environmental Impacts:</strong>
+            Identify and explain two ways this issue
+            affects living organisms, ecosystems,
+            or Earth's natural systems.
+          </li>
+
+          <li>
+            <strong>Scientific Evidence:</strong>
+            What scientific evidence supports your
+            explanation? Include information from
+            trustworthy sources.
+          </li>
+
+          <li>
+            <strong>Possible Solutions:</strong>
+            Describe one realistic solution that could
+            reduce the environmental impacts of
+            your chosen issue. What evidence supports
+            your proposed solution?
+          </li>
+
+        </ol>
+
+      </div>
+
+    </section>
+
+    <!-- Research Reminder -->
+
+    <section class="driving-question">
+
+      <strong>Research Reminder</strong>
+
+      Use trustworthy scientific sources such as NASA,
+      NOAA, EPA, universities, and scientific research
+      organizations. Record the names or links of
+      the sources you use so you can support
+      your explanations with evidence.
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+      <a href="index.html">
+        ← Return to All Environmental Topics
+      </a>
+
+    </footer>
+
+  </main>
+
+</body>
+</html>

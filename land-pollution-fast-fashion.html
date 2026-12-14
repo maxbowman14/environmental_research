@@ -1,10 +1,432 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Land Pollution &amp; Fast Fashion</title><style>body{margin:0;font:18px/1.6 system-ui,sans-serif;background:#f1f7f4;color:#173b3b}main{max-width:800px;margin:3rem auto;padding:2rem;background:white;border-radius:16px;box-shadow:0 5px 25px #1232}a{color:#146553;font-weight:700}h1{line-height:1.2}.note{background:#e7f5ec;padding:1rem;border-left:5px solid #31876a;border-radius:5px}</style></head><body><main><a href="index.html">← Back to all topics</a><h1>Land Pollution &amp; Fast Fashion</h1><p class="note"><strong>Driving question:</strong> What happens to clothing before and after we wear it?</p><h2>Investigate</h2><p>
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-https://www.youtube.com/watch?v=aCPEwv3sZbs&time_continue=2&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Fdocs.google.com%2F&embeds_referring_origin=https%3A%2F%2Fdocs.google.com
+  <title>Land Pollution &amp; Fast Fashion</title>
 
-https://www.youtube.com/watch?v=YOA0D0i5-fA&time_continue=3&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Fdocs.google.com%2F&embeds_referring_origin=https%3A%2F%2Fdocs.google.com
+  <style>
 
-https://www.sciencedaily.com/releases/2017/04/170402111300.htm
+    /* =====================================
+       CORAL, ROSE & BURGUNDY THEME
+    ===================================== */
 
-</p><h2>Think about it</h2><ol><li>What human activities contribute to this issue?</li><li>What are two environmental impacts?</li><li>What evidence could support a possible solution?</li></ol></main></body></html>
+    :root {
+      --primary: #B34D60;
+      --primary-dark: #782C45;
+      --background: #FFF3F3;
+      --light-accent: #FBE1E5;
+      --card-background: #FFFAFA;
+      --border: #EFCBD2;
+      --text: #442A35;
+      --secondary-text: #70545F;
+    }
+
+    /* =====================================
+       GENERAL PAGE FORMATTING
+    ===================================== */
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: system-ui, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      background: var(--background);
+      color: var(--text);
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 40px;
+      background: white;
+      border-radius: 18px;
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      margin-top: 15px;
+      margin-bottom: 10px;
+      font-size: clamp(28px, 5vw, 38px);
+      line-height: 1.2;
+      color: var(--primary-dark);
+    }
+
+    h2 {
+      margin-top: 35px;
+      margin-bottom: 15px;
+      font-size: 24px;
+      color: var(--primary);
+    }
+
+    p {
+      margin-bottom: 18px;
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    a:hover {
+      color: var(--primary-dark);
+    }
+
+    a:focus-visible {
+      outline: 3px solid #D49A24;
+      outline-offset: 4px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 15px;
+      text-decoration: none;
+    }
+
+    .subtitle {
+      color: var(--secondary-text);
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    /* =====================================
+       DRIVING QUESTION
+    ===================================== */
+
+    .driving-question {
+      background: var(--light-accent);
+      border-left: 6px solid var(--primary);
+      padding: 22px;
+      border-radius: 10px;
+      margin: 25px 0;
+    }
+
+    .driving-question strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--primary-dark);
+      font-size: 18px;
+    }
+
+    /* =====================================
+       RESOURCE CARDS
+    ===================================== */
+
+    .resources {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .resource-card {
+      padding: 22px;
+      background: var(--card-background);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .resource-card h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      color: var(--primary-dark);
+    }
+
+    .resource-card p {
+      margin: 0 0 15px;
+      color: var(--secondary-text);
+    }
+
+    .resource-type {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 4px 12px;
+      border-radius: 20px;
+      background: var(--light-accent);
+      color: var(--primary-dark);
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .resource-button {
+      display: inline-block;
+      padding: 10px 18px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 700;
+      transition: background 0.2s;
+    }
+
+    .resource-button:hover {
+      background: var(--primary-dark);
+      color: white;
+    }
+
+    /* =====================================
+       REFLECTION QUESTIONS
+    ===================================== */
+
+    .reflection {
+      background: var(--card-background);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px 28px;
+      margin-top: 20px;
+    }
+
+    .reflection ol {
+      padding-left: 25px;
+      margin: 0;
+    }
+
+    .reflection li {
+      margin-bottom: 18px;
+      padding-left: 6px;
+    }
+
+    .reflection li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* =====================================
+       FOOTER
+    ===================================== */
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+
+    /* =====================================
+       MOBILE FORMATTING
+    ===================================== */
+
+    @media (max-width: 600px) {
+
+      body {
+        padding: 12px;
+      }
+
+      main {
+        margin: 10px auto;
+        padding: 24px 18px;
+      }
+
+      .resource-card {
+        padding: 18px;
+      }
+
+      .reflection {
+        padding: 20px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <main>
+
+    <!-- Navigation -->
+
+    <nav aria-label="Back navigation">
+      <a class="back-link" href="index.html">
+        ← Back to All Topics
+      </a>
+    </nav>
+
+    <!-- Page Header -->
+
+    <header>
+
+      <h1>🧵 Land Pollution &amp; Fast Fashion</h1>
+
+      <p class="subtitle">
+        Exploring how clothing production, consumption,
+        and disposal affect Earth's natural resources
+        and ecosystems.
+      </p>
+
+    </header>
+
+    <!-- Driving Question -->
+
+    <section class="driving-question">
+
+      <strong>Driving Question</strong>
+
+      What happens to clothing before and after we wear it,
+      how does fast fashion contribute to environmental pollution,
+      and what solutions could reduce its impacts?
+
+    </section>
+
+    <!-- Learning Resources -->
+
+    <section aria-labelledby="resources-heading">
+
+      <h2 id="resources-heading">Explore the Resources</h2>
+
+      <p>
+        Investigate how clothing is manufactured, why fast fashion
+        creates environmental challenges, and what happens to
+        clothing when it is no longer wanted.
+      </p>
+
+      <div class="resources">
+
+        <!-- Video Resource 1 -->
+
+        <article class="resource-card">
+
+          <span class="resource-type">Educational Video</span>
+
+          <h3>Video Investigation: Clothing &amp; the Environment</h3>
+
+          <p>
+            Watch this video and identify environmental impacts
+            associated with clothing production and consumption.
+            Look for examples of how human activities affect
+            natural resources.
+          </p>
+
+          <a
+            class="resource-button"
+            href="https://www.youtube.com/watch?v=aCPEwv3sZbs&amp;time_continue=2&amp;source_ve_path=NzY3NTg&amp;embeds_referring_euri=https%3A%2F%2Fdocs.google.com%2F&amp;embeds_referring_origin=https%3A%2F%2Fdocs.google.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Watch Video 1 ↗
+          </a>
+
+        </article>
+
+        <!-- Video Resource 2 -->
+
+        <article class="resource-card">
+
+          <span class="resource-type">Educational Video</span>
+
+          <h3>Video Investigation: Fast Fashion &amp; Waste</h3>
+
+          <p>
+            Explore the environmental challenges associated
+            with fast fashion. Consider how clothing waste,
+            manufacturing, and consumer choices may
+            contribute to pollution.
+          </p>
+
+          <a
+            class="resource-button"
+            href="https://www.youtube.com/watch?v=YOA0D0i5-fA&amp;time_continue=3&amp;source_ve_path=NzY3NTg&amp;embeds_referring_euri=https%3A%2F%2Fdocs.google.com%2F&amp;embeds_referring_origin=https%3A%2F%2Fdocs.google.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Watch Video 2 ↗
+          </a>
+
+        </article>
+
+        <!-- ScienceDaily Article -->
+
+        <article class="resource-card">
+
+          <span class="resource-type">Scientific Research</span>
+
+          <h3>ScienceDaily: Environmental Research</h3>
+
+          <p>
+            Read about scientific research related to
+            environmental pollution. Identify evidence
+            that could help explain environmental problems
+            or support possible solutions.
+          </p>
+
+          <a
+            class="resource-button"
+            href="https://www.sciencedaily.com/releases/2017/04/170402111300.htm"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Read the Research ↗
+          </a>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- Reflection Questions -->
+
+    <section aria-labelledby="reflection-heading">
+
+      <h2 id="reflection-heading">Think About It</h2>
+
+      <p>
+        After exploring the resources, use scientific evidence
+        to answer the following questions.
+      </p>
+
+      <div class="reflection">
+
+        <ol>
+
+          <li>
+            <strong>Human Activities:</strong>
+            How do clothing manufacturing, shopping habits,
+            and disposal contribute to land pollution
+            and other environmental problems?
+          </li>
+
+          <li>
+            <strong>Environmental Impacts:</strong>
+            Identify and explain two ways fast fashion
+            affects ecosystems or natural resources.
+            Consider textile waste, water pollution,
+            and resource consumption.
+          </li>
+
+          <li>
+            <strong>Possible Solutions:</strong>
+            Describe one strategy that could reduce
+            the environmental impacts of fast fashion.
+            What scientific evidence supports
+            your proposed solution?
+          </li>
+
+        </ol>
+
+      </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+      <a href="index.html">
+        ← Return to All Environmental Topics
+      </a>
+
+    </footer>
+
+  </main>
+
+</body>
+</html>

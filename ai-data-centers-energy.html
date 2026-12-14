@@ -1,1 +1,408 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Artificial Intelligence, Data Centers &amp; Energy Use</title><style>body{margin:0;font:18px/1.6 system-ui,sans-serif;background:#f1f7f4;color:#173b3b}main{max-width:800px;margin:3rem auto;padding:2rem;background:white;border-radius:16px;box-shadow:0 5px 25px #1232}a{color:#146553;font-weight:700}h1{line-height:1.2}.note{background:#e7f5ec;padding:1rem;border-left:5px solid #31876a;border-radius:5px}</style></head><body><main><a href="index.html">← Back to all topics</a><h1>Artificial Intelligence, Data Centers &amp; Energy Use</h1><p class="note"><strong>Driving question:</strong> What resources are needed to power digital technology?</p><h2>Investigate</h2><p>This is a starter page. Replace this section with your lesson content, images, videos, readings, or interactive activities.</p><h2>Think about it</h2><ol><li>What human activities contribute to this issue?</li><li>What are two environmental impacts?</li><li>What evidence could support a possible solution?</li></ol></main></body></html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Artificial Intelligence, Data Centers &amp; Energy Use</title>
+
+  <style>
+
+    /* =====================================
+       BLUE & CYAN TECHNOLOGY THEME
+    ===================================== */
+
+    :root {
+      --primary: #087EAE;
+      --primary-dark: #16466B;
+      --background: #EDF6FC;
+      --light-accent: #DDF2FC;
+      --card-background: #F5FAFE;
+      --border: #BEDFEF;
+      --text: #19364A;
+      --secondary-text: #496477;
+    }
+
+    /* =====================================
+       GENERAL PAGE FORMATTING
+    ===================================== */
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: system-ui, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      background: var(--background);
+      color: var(--text);
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 40px;
+      background: white;
+      border-radius: 18px;
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      margin-top: 15px;
+      margin-bottom: 10px;
+      font-size: clamp(28px, 5vw, 38px);
+      line-height: 1.2;
+      color: var(--primary-dark);
+    }
+
+    h2 {
+      margin-top: 35px;
+      margin-bottom: 15px;
+      font-size: 24px;
+      color: var(--primary);
+    }
+
+    p {
+      margin-bottom: 18px;
+    }
+
+    a {
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    a:hover {
+      color: var(--primary-dark);
+    }
+
+    a:focus-visible {
+      outline: 3px solid #E0A42B;
+      outline-offset: 4px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 15px;
+      text-decoration: none;
+    }
+
+    .subtitle {
+      color: var(--secondary-text);
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    /* =====================================
+       DRIVING QUESTION
+    ===================================== */
+
+    .driving-question {
+      background: var(--light-accent);
+      border-left: 6px solid var(--primary);
+      padding: 22px;
+      border-radius: 10px;
+      margin: 25px 0;
+    }
+
+    .driving-question strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--primary-dark);
+      font-size: 18px;
+    }
+
+    /* =====================================
+       RESOURCE CARDS
+    ===================================== */
+
+    .resources {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .resource-card {
+      padding: 22px;
+      background: var(--card-background);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .resource-card h3 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      color: var(--primary-dark);
+    }
+
+    .resource-card p {
+      margin: 0 0 15px;
+      color: var(--secondary-text);
+    }
+
+    .resource-type {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 4px 12px;
+      border-radius: 20px;
+      background: var(--light-accent);
+      color: var(--primary-dark);
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .resource-button {
+      display: inline-block;
+      padding: 10px 18px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 700;
+      transition: background 0.2s;
+    }
+
+    .resource-button:hover {
+      background: var(--primary-dark);
+      color: white;
+    }
+
+    /* =====================================
+       REFLECTION QUESTIONS
+    ===================================== */
+
+    .reflection {
+      background: var(--card-background);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px 28px;
+      margin-top: 20px;
+    }
+
+    .reflection ol {
+      padding-left: 25px;
+      margin: 0;
+    }
+
+    .reflection li {
+      margin-bottom: 18px;
+      padding-left: 6px;
+    }
+
+    .reflection li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* =====================================
+       FOOTER
+    ===================================== */
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+
+    /* =====================================
+       MOBILE FORMATTING
+    ===================================== */
+
+    @media (max-width: 600px) {
+
+      body {
+        padding: 12px;
+      }
+
+      main {
+        margin: 10px auto;
+        padding: 24px 18px;
+      }
+
+      .resource-card {
+        padding: 18px;
+      }
+
+      .reflection {
+        padding: 20px;
+      }
+
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <main>
+
+    <!-- Navigation -->
+
+    <nav aria-label="Back navigation">
+      <a class="back-link" href="index.html">
+        ← Back to All Topics
+      </a>
+    </nav>
+
+    <!-- Page Header -->
+
+    <header>
+
+      <h1>🤖 Artificial Intelligence, Data Centers &amp; Energy Use</h1>
+
+      <p class="subtitle">
+        Exploring the environmental impacts of artificial intelligence,
+        digital technology, and the resources needed to power data centers.
+      </p>
+
+    </header>
+
+    <!-- Driving Question -->
+
+    <section class="driving-question">
+
+      <strong>Driving Question</strong>
+
+      What natural resources are needed to power artificial intelligence
+      and data centers, how does their growing use affect the environment,
+      and what solutions could reduce these impacts?
+
+    </section>
+
+    <!-- Learning Resources -->
+
+    <section aria-labelledby="resources-heading">
+
+      <h2 id="resources-heading">Explore the Resources</h2>
+
+      <p>
+        Investigate how artificial intelligence and data centers
+        use electricity and water. Explore research about the
+        environmental impacts of digital technology and possible
+        solutions for reducing resource consumption.
+      </p>
+
+      <div class="resources">
+
+        <!-- Pew Research Center -->
+
+        <article class="resource-card">
+
+          <span class="resource-type">Research &amp; Data</span>
+
+          <h3>Pew Research Center: Energy Use at U.S. Data Centers</h3>
+
+          <p>
+            Explore research about how much electricity data centers
+            use in the United States and how the growth of artificial
+            intelligence may affect future energy demand.
+            Consider how increased electricity consumption
+            could impact the environment.
+          </p>
+
+          <a
+            class="resource-button"
+            href="https://www.pewresearch.org/short-reads/2025/10/24/what-we-know-about-energy-use-at-us-data-centers-amid-the-ai-boom/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Explore the Research ↗
+          </a>
+
+        </article>
+
+        <!-- World Resources Institute -->
+
+        <article class="resource-card">
+
+          <span class="resource-type">Environmental Research</span>
+
+          <h3>World Resources Institute: Data Center Growth and Impacts</h3>
+
+          <p>
+            Investigate how the rapid growth of data centers
+            affects electricity demand, water resources,
+            and local communities. Explore potential solutions
+            that could make data centers more environmentally
+            sustainable.
+          </p>
+
+          <a
+            class="resource-button"
+            href="https://www.wri.org/insights/us-data-center-growth-impacts"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Investigate Environmental Impacts ↗
+          </a>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- Reflection Questions -->
+
+    <section aria-labelledby="reflection-heading">
+
+      <h2 id="reflection-heading">Think About It</h2>
+
+      <p>
+        After exploring the resources, use scientific evidence
+        to answer the following questions.
+      </p>
+
+      <div class="reflection">
+
+        <ol>
+
+          <li>
+            <strong>Human Activities:</strong>
+            How does the increasing use of artificial intelligence,
+            cloud computing, and other digital technologies
+            contribute to greater electricity and water demand?
+          </li>
+
+          <li>
+            <strong>Environmental Impacts:</strong>
+            Identify and explain two environmental impacts
+            associated with operating large data centers.
+            Consider energy production, water consumption,
+            and greenhouse gas emissions.
+          </li>
+
+          <li>
+            <strong>Possible Solutions:</strong>
+            Describe one strategy that could reduce the
+            environmental impacts of data centers.
+            What scientific evidence supports your
+            proposed solution?
+          </li>
+
+        </ol>
+
+      </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+      <a href="index.html">
+        ← Return to All Environmental Topics
+      </a>
+
+    </footer>
+
+  </main>
+
+</body>
+</html>
